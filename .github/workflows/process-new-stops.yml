@@ -22,7 +22,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install arcgis requests
+        run: pip install arcgis requests pyproj
 
       - name: Process new stops
         env:
